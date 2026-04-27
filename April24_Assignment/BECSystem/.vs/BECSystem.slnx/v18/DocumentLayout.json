@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\data\\courseenquirydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\data\\courseenquirydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\models\\errorlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\models\\errorlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\becsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\becsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\controllers\\enquirycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\controllers\\enquirycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\models\\enquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\models\\enquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\dto\\enquirydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\dto\\enquirydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|c:\\pari_assignments\\pari_week6assignment\\april17_assignment\\becsystem\\becsystem\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5D6FCC-4893-51A5-7690-E917FAA8A9C7}|BECSystem\\BECSystem.csproj|solutionrelative:becsystem\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Program.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Program.cs",
+              "RelativeToolTip": "BECSystem\\Program.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAiwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:55:04.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseEnquiryDbContext.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Data\\CourseEnquiryDbContext.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Data\\CourseEnquiryDbContext.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Data\\CourseEnquiryDbContext.cs",
+              "RelativeToolTip": "BECSystem\\Data\\CourseEnquiryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:39:19.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorLog.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\ErrorLog.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Models\\ErrorLog.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\ErrorLog.cs",
+              "RelativeToolTip": "BECSystem\\Models\\ErrorLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T10:25:43.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BECSystem.csproj",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\BECSystem.csproj",
+              "RelativeDocumentMoniker": "BECSystem\\BECSystem.csproj",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\BECSystem.csproj",
+              "RelativeToolTip": "BECSystem\\BECSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T09:28:43.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "BECSystem\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:16:25.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "BECSystem\\DTO\\PaymentDto.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\PaymentDto.cs",
+              "RelativeToolTip": "BECSystem\\DTO\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T10:19:27.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnquiryController.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\EnquiryController.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Controllers\\EnquiryController.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\EnquiryController.cs",
+              "RelativeToolTip": "BECSystem\\Controllers\\EnquiryController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:11:23.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "BECSystem\\appsettings.json",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\appsettings.json",
+              "RelativeToolTip": "BECSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T05:14:45.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "BECSystem\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T10:27:08.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Enquiry.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\Enquiry.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Models\\Enquiry.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\Enquiry.cs",
+              "RelativeToolTip": "BECSystem\\Models\\Enquiry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:29:57.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnquiryDto.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\EnquiryDto.cs",
+              "RelativeDocumentMoniker": "BECSystem\\DTO\\EnquiryDto.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\EnquiryDto.cs",
+              "RelativeToolTip": "BECSystem\\DTO\\EnquiryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T10:13:33.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Models\\Payment.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\Payment.cs",
+              "RelativeToolTip": "BECSystem\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:32:12.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "BECSystem\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:15:08.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BECSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:14:44.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Models\\Course.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\Course.cs",
+              "RelativeToolTip": "BECSystem\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:28:21.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "BECSystem\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:48:14.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\CourseDto.cs",
+              "RelativeDocumentMoniker": "BECSystem\\DTO\\CourseDto.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\CourseDto.cs",
+              "RelativeToolTip": "BECSystem\\DTO\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:53:25.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "BECSystem\\DTO\\RegisterDto.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\RegisterDto.cs",
+              "RelativeToolTip": "BECSystem\\DTO\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:29:29.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BECSystem\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "BECSystem\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:30:27.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Services\\UserService.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Services\\UserService.cs",
+              "RelativeToolTip": "BECSystem\\Services\\UserService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:03:40.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "BECSystem\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Pari_Assignments\\Pari_Week6Assignment\\April17_Assignment\\BECSystem\\BECSystem\\Services\\IUserService.cs",
+              "RelativeToolTip": "BECSystem\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:01:15.96Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

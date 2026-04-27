@@ -1,0 +1,14 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.log
+
+# Sensitive configs
+appsettings.json
+
+# OS junk
+.DS_Store
+Thumbs.db
